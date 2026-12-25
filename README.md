@@ -1,66 +1,77 @@
-<a href="https://vishaalkarthik.com"><img src="assets/hero.svg" width="100%" alt="Vishaal Karthik B, Software Engineer (Mobile) at Workhall. I build the systems under React Native apps: registries, gesture engines, release pipelines. 14.8K npm downloads, 52 stars on my packages, 21 merged upstream PRs, 3.5+ years of production React Native. vishaalkarthik.com" /></a>
+<p><picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-phone.svg">
+  <img src="assets/hero.svg" width="100%" alt="Vishaal Karthik, Software Engineer (Mobile) at Workhall. I build the systems under React Native apps: registries, gesture engines and release pipelines.">
+</picture></p>
 
-<a href="https://github.com/vishaal2002/react-native-board-view"><img src="assets/card-board-view.svg" width="59.3%" alt="react-native-board-view: Kanban and swimlane boards for React Native and Expo. 29 stars, 1.6K downloads, janky frames cut from 42% to 0.4%." /></a><a href="https://github.com/vishaal2002/rn-rich-text-editor"><img src="assets/card-rich-text-editor.svg" width="40.5%" alt="rn-rich-text-editor: rich text editing for React Native. 12.4K downloads, 13 stars, 75 releases." /></a>
-<a href="https://github.com/vishaal2002/audit-rn"><img src="assets/card-audit-rn.svg" width="33.26%" alt="audit-rn: AST-based OWASP Mobile Top 10 audit for React Native, with SARIF output for CI." /></a><a href="https://haulguard-routes.vercel.app"><img src="assets/card-haulguard.svg" width="33.26%" alt="HaulGuard: weather-aware truck route safety, React 19 and Django. Live app." /></a><a href="https://orbis-earth.vercel.app"><img src="assets/card-orbis.svg" width="33.26%" alt="Orbis: a 3D globe with 14 lenses and no backend, Three.js and GLSL. Live app." /></a>
-<a href="https://vishaalkarthik.com"><img src="assets/card-impact.svg" width="99.8%" alt="In production at Workhall since January 2023: 3 to 1 files per new component (67 files migrated); same-day hotfixes with Stallion OTA; 16+ VAPT findings remediated; 200+ Dependabot alerts resolved; 2,000+ ESLint issues to 0; zero incidents across React Native 0.77 to 0.86 and the New Architecture; about 400 field users a day; 24-unit web grid to 8-unit mobile grid." /></a>
-<a href="https://www.npmjs.com/~vishaalkarthik"><img src="assets/card-npm.svg" width="99.8%" alt="npm downloads by month, June 2025 to October 2026, stacked by package. 14,877 all-time: rn-rich-text-editor 12,393, react-native-board-view 1,645, react-native-geocodex 839. Peak month February 2026 with 4,003." /></a>
-<a href="https://github.com/vishaal2002"><img src="assets/card-activity.svg" width="49.9%" alt="276 GitHub contributions in the last 12 months: 192 commits, 25 pull requests, 32 in private repositories, shown as a contribution heatmap." /></a><a href="https://github.com/vishaal2002/react-native-board-view/blob/main/docs/benchmarks.md"><img src="assets/card-bench.svg" width="49.9%" alt="react-native-board-view before and after: janky frames 42–45% to 0.4%, card renders per drop 480 to 4, Move sheet open 450 ms to 100 ms." /></a>
-<a href="https://vishaalkarthik.com"><img src="assets/card-journey.svg" width="49.9%" alt="Software Engineer at Workhall since January 2023. B.E. Mechatronics Engineering, Thiagarajar College of Engineering, 2019 to 2023, CGPA 9.42 of 10, department rank holder. Certified: Oracle Multicloud Architect, Oracle Generative AI Professional, Azure AZ-900, AWS Cloud Practitioner, Google Data Analytics." /></a><a href="https://vishaalkarthik.com"><img src="assets/card-lab.svg" width="49.9%" alt="On the bench: Kalibr, a daily perception calibration app (in development); Bloom, a privacy-first on-device cycle tracker (final stretch); Nook, a desktop break companion in Tauri 2 (early build)." /></a>
-<a href="https://q8n4kw.vercel.app"><img src="assets/card-gale.svg" width="49.9%" alt="Gale: day-ahead wind desk for GB power auctions. Live app." /></a><a href="https://github.com/search?q=author%3Avishaal2002+is%3Apr+is%3Amerged&type=pullrequests"><img src="assets/card-upstream.svg" width="49.9%" alt="21 merged PRs in other projects, including OpenTelemetry, rocketmq-rust and the React Native Directory." /></a>
+[![vishaalkarthik.com](https://img.shields.io/badge/vishaalkarthik.com-21262d?style=for-the-badge)](https://vishaalkarthik.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-21262d?style=for-the-badge)](https://linkedin.com/in/vishaal-karthik-bvk)
+[![Medium](https://img.shields.io/badge/Medium-21262d?style=for-the-badge)](https://medium.com/@vishaalkarthik104)
+[![Email](https://img.shields.io/badge/Email-21262d?style=for-the-badge)](mailto:vishaalkarthikb@gmail.com)
+[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFCB2E?style=for-the-badge&logo=buymeacoffee&logoColor=2B1B05)](https://buymeacoffee.com/vishaalkarthik)
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-21262d?style=for-the-badge&logo=githubsponsors&logoColor=EA4AAA)](https://github.com/sponsors/vishaal2002)
 
-<img src="assets/stack.svg" width="100%" alt="Stack: React Native, TypeScript, Expo, Reanimated, Gesture Handler, FlashList, Swift, Kotlin, Node.js, React 19, Next.js, Django, FastAPI, Three.js, GLSL, Firebase, GitHub Actions, Docker, AWS, Azure." />
+## New: Tracklings
 
-<details>
-<summary><b>📊 Data behind the charts</b></summary>
+<a href="https://tracklings-kit.vercel.app"><img src="https://raw.githubusercontent.com/vishaal2002/tracklings/main/.github/media/film.webp" width="100%" alt="A bowl of noodles snaps a progress bar, characters flash past, and a deck of 21 colourful status cards is dealt out."></a>
 
-<br/>
+21 live status cards for React Native, each with a character you can pick up and throw. Food orders, flights, parking, workouts and more, with late, offline and cancelled designed too. Free under the MIT licence.
 
-**npm downloads by month** (from the npm registry API)
+**[Try them live](https://tracklings-kit.vercel.app)** or **[get the code](https://github.com/vishaal2002/tracklings)**.
 
-| Month | rn-rich-text-editor | react-native-board-view | react-native-geocodex | Total |
-|---|---:|---:|---:|---:|
-| Jun 2025 | 0 | 0 | 310 | 310 |
-| Jul 2025 | 0 | 0 | 26 | 26 |
-| Aug 2025 | 0 | 0 | 15 | 15 |
-| Sep 2025 | 0 | 0 | 12 | 12 |
-| Oct 2025 | 0 | 0 | 55 | 55 |
-| Nov 2025 | 0 | 0 | 22 | 22 |
-| Dec 2025 | 0 | 0 | 23 | 23 |
-| Jan 2026 | 2,627 | 0 | 24 | 2,651 |
-| Feb 2026 | 3,965 | 0 | 38 | 4,003 |
-| Mar 2026 | 1,935 | 0 | 39 | 1,974 |
-| Apr 2026 | 400 | 0 | 7 | 407 |
-| May 2026 | 585 | 0 | 62 | 647 |
-| Jun 2026 | 1,117 | 0 | 47 | 1,164 |
-| Jul 2026 | 297 | 0 | 56 | 353 |
-| Aug 2026 | 445 | 0 | 48 | 493 |
-| Sep 2026 | 475 | 0 | 20 | 495 |
-| Oct 2026 | 506 | 1,572 | 24 | 2,102 |
-| **All-time to 6 Nov 2026** | 12,393 | 1,645 | 839 | **14,877** |
+## Open source
 
-**react-native-board-view benchmarks** (from [docs/benchmarks.md](https://github.com/vishaal2002/react-native-board-view/blob/main/docs/benchmarks.md), release builds)
+**[react-native-board-view](https://github.com/vishaal2002/react-native-board-view)**<br>
+Kanban and swimlane boards for React Native and Expo. Cards move between long virtualized columns, and go back if your server says no. Auto-scroll on a 500-card column went from 42-45% janky frames to 0.4% ([benchmarks](https://github.com/vishaal2002/react-native-board-view/blob/main/docs/benchmarks.md)).<br>
+![Stars](https://img.shields.io/github/stars/vishaal2002/react-native-board-view?style=flat-square&label=stars&labelColor=21262d&color=d95926) ![Downloads](https://img.shields.io/npm/dm/react-native-board-view?style=flat-square&label=npm&labelColor=21262d&color=d95926)
 
-| Measure | Before | After | Build and device |
-|---|---:|---:|---|
-| Janky frames, auto-scroll on a 500-card column | 42–45% | 0.4% | 0.5.0, Pixel 9 Pro emulator |
-| Card renders per drop, 20 × 6 swimlanes | 480 | 4 | 0.8.1, vivo V2158 |
-| Move sheet, tap to first frame | ~450 ms | ~100 ms | 0.8.1, vivo V2158 |
+**[rn-rich-text-editor](https://github.com/vishaal2002/rn-rich-text-editor)**<br>
+A rich text editor for React Native: formatting, lists, media, smart paste and read-only mode.<br>
+![Stars](https://img.shields.io/github/stars/vishaal2002/rn-rich-text-editor?style=flat-square&label=stars&labelColor=21262d&color=3987e5) ![Downloads](https://img.shields.io/npm/dm/rn-rich-text-editor?style=flat-square&label=npm&labelColor=21262d&color=3987e5)
 
-<sub>Regenerate the charts with <code>python3 scripts/data_cards.py</code>.</sub>
+**[react-native-geocodex](https://github.com/vishaal2002/react-native-geocodex)**<br>
+Turns addresses into coordinates and back, using OpenStreetMap. No API key.<br>
+![Stars](https://img.shields.io/github/stars/vishaal2002/react-native-geocodex?style=flat-square&label=stars&labelColor=21262d&color=199e70) ![Downloads](https://img.shields.io/npm/dm/react-native-geocodex?style=flat-square&label=npm&labelColor=21262d&color=199e70)
 
-</details>
+**[audit-rn](https://github.com/vishaal2002/audit-rn)**<br>
+A security audit for React Native code. It reads the syntax tree instead of searching text, checks against the OWASP Mobile Top 10, and reports in SARIF for CI.
 
-### ✍️ Writing
+<p><picture>
+  <source media="(max-width: 600px)" srcset="assets/npm-phone.svg">
+  <img src="assets/npm.svg" width="100%" alt="Chart of npm downloads by month for rn-rich-text-editor, react-native-board-view and react-native-geocodex.">
+</picture></p>
 
-<sub>10 articles on mobile engineering, published in Stackademic and JavaScript in Plain English. The latest:</sub>
+I also send fixes upstream, including to [OpenTelemetry's eBPF profiler](https://github.com/open-telemetry/opentelemetry-ebpf-profiler/pull/1066), [rocketmq-rust](https://github.com/mxsm/rocketmq-rust/pull/5574) and the [React Native Directory](https://github.com/react-native-community/directory/pull/2190). [See all merged pull requests](https://github.com/search?q=author%3Avishaal2002+is%3Apr+is%3Amerged+-user%3Avishaal2002&type=pullrequests).
+
+## At work
+
+At **Workhall** I build the iOS and Android app of an enterprise no-code platform, from one React Native codebase.
+
+- **Architecture:** a component registry took a new component from 3 file changes to 1.
+- **Upgrades:** React Native 0.77 to 0.86 in verified hops, with no production incidents from the migration.
+- **Releases:** production hotfixes reach users the same day instead of days later.
+- **Security:** 16+ penetration test findings fixed and 200+ Dependabot alerts resolved.
+
+`React Native` `TypeScript` `Expo` `Reanimated` `Gesture Handler` `FlashList` `Swift` `Kotlin` `Node.js` `Next.js` `Django` `Firebase` `GitHub Actions`
+
+## Live on the web
+
+<a href="https://getpayanam.vercel.app"><img src="assets/payanam.webp" width="49%" alt="Payanam's journey planner: Know when to leave, and which way."></a>
+<a href="https://orbis-earth.vercel.app"><img src="assets/orbis.webp" width="49%" alt="Orbis, a 3D globe with the words One planet, infinite perspectives."></a>
+
+- **[Payanam](https://getpayanam.vercel.app)** reads the weather, air and hill roads for the hour you reach them, then finds the best time to leave.
+- **[Orbis](https://orbis-earth.vercel.app)** is a 3D globe with 14 ways to look at the planet, and no backend.
+- **[HaulGuard](https://haulguard-routes.vercel.app)** picks the safest of three truck routes from the weather along the way.
+- **[Gale](https://q8n4kw.vercel.app)** scores wind forecasts for Britain's day-ahead power auctions.
+
+## Writing
 
 - [The Hotfix Was Ready. The App Store Wasn't.](https://javascript.plainenglish.io/the-hotfix-was-ready-the-app-store-wasnt-9d684386d865)
-- [From a Giant Switch to a Component Registry in React Native](https://javascript.plainenglish.io/from-a-giant-switch-to-a-component-registry-in-react-native-64eb153870d4)
 - [The React Native Upgrade I Didn't Want to Do in One Shot](https://blog.stackademic.com/the-react-native-upgrade-i-didnt-want-to-do-in-one-shot-a4aa8d25a6e0)
-- [Target API 36: The Android 16 Change That Caught Us by Surprise](https://blog.stackademic.com/target-api-36-the-android-16-change-that-caught-us-by-surprise-59f342aba431)
+- [From a Giant Switch to a Component Registry in React Native](https://javascript.plainenglish.io/from-a-giant-switch-to-a-component-registry-in-react-native-64eb153870d4)
+- [What 3 Years of React Native Taught Me That the Docs Never Will](https://blog.stackademic.com/what-3-years-of-react-native-taught-me-that-the-docs-never-will-6b921993550b)
 
-### 🤝 Get in touch
+[More on Medium](https://medium.com/@vishaalkarthik104)
 
-<a href="https://vishaalkarthik.com"><img src="assets/btn-website.svg" width="24.8%" alt="vishaalkarthik.com" /></a><a href="https://linkedin.com/in/vishaal-karthik-bvk"><img src="assets/btn-linkedin.svg" width="24.8%" alt="LinkedIn" /></a><a href="https://medium.com/@vishaalkarthik104"><img src="assets/btn-medium.svg" width="24.8%" alt="Medium" /></a><a href="mailto:vishaalkarthikb@gmail.com"><img src="assets/btn-email.svg" width="24.8%" alt="Email" /></a>
+## Support my work
 
-<sub>Numbers from npm, GitHub and <a href="https://vishaalkarthik.com">vishaalkarthik.com</a>, November 2026.</sub>
+My packages are free, and I look after them in my own time. If one saved you an afternoon, you can [buy me a coffee](https://buymeacoffee.com/vishaalkarthik) or [sponsor me on GitHub](https://github.com/sponsors/vishaal2002). A star helps too.
