@@ -20,17 +20,37 @@
 
 ## Open source
 
+<p><picture>
+  <source media="(max-width: 600px)" srcset="assets/board-phone.webp">
+  <img src="assets/board.webp" width="100%" alt="Three phones running react-native-board-view: a card dragged between columns, a drop across swimlanes, and a move refused by a rule.">
+</picture></p>
+
 **[react-native-board-view](https://github.com/vishaal2002/react-native-board-view)**<br>
 Kanban and swimlane boards for React Native and Expo. Cards move between long virtualized columns, and go back if your server says no. Auto-scroll on a 500-card column went from 42-45% janky frames to 0.4% ([benchmarks](https://github.com/vishaal2002/react-native-board-view/blob/main/docs/benchmarks.md)).<br>
 ![Stars](https://img.shields.io/github/stars/vishaal2002/react-native-board-view?style=flat-square&label=stars&labelColor=21262d&color=d95926) ![Downloads](https://img.shields.io/npm/dm/react-native-board-view?style=flat-square&label=npm&labelColor=21262d&color=d95926)
+
+<p><br><picture>
+  <source media="(max-width: 600px)" srcset="assets/editor-phone.webp">
+  <img src="assets/editor.webp" width="100%" alt="rn-rich-text-editor in use: a title becomes a heading, a time is made bold and highlighted, and a checklist item is ticked, all from its toolbar.">
+</picture></p>
 
 **[rn-rich-text-editor](https://github.com/vishaal2002/rn-rich-text-editor)**<br>
 A rich text editor for React Native: formatting, lists, media, smart paste and read-only mode.<br>
 ![Stars](https://img.shields.io/github/stars/vishaal2002/rn-rich-text-editor?style=flat-square&label=stars&labelColor=21262d&color=3987e5) ![Downloads](https://img.shields.io/npm/dm/rn-rich-text-editor?style=flat-square&label=npm&labelColor=21262d&color=3987e5)
 
+<p><br><picture>
+  <source media="(max-width: 600px)" srcset="assets/geocodex-phone.webp">
+  <img src="assets/geocodex.webp" width="100%" alt="react-native-geocodex turning 'Eiffel Tower, Paris' into its latitude, longitude and address, shown on a map.">
+</picture></p>
+
 **[react-native-geocodex](https://github.com/vishaal2002/react-native-geocodex)**<br>
 Turns addresses into coordinates and back, using OpenStreetMap. No API key.<br>
 ![Stars](https://img.shields.io/github/stars/vishaal2002/react-native-geocodex?style=flat-square&label=stars&labelColor=21262d&color=199e70) ![Downloads](https://img.shields.io/npm/dm/react-native-geocodex?style=flat-square&label=npm&labelColor=21262d&color=199e70)
+
+<p><br><picture>
+  <source media="(max-width: 600px)" srcset="assets/audit-phone.webp">
+  <img src="assets/audit.webp" width="100%" alt="Part of an audit-rn report on its sample app: 5 critical, 9 high, 2 medium and 3 low findings, each with a file, a line and an OWASP category.">
+</picture></p>
 
 **[audit-rn](https://github.com/vishaal2002/audit-rn)**<br>
 A security audit for React Native code. It reads the syntax tree instead of searching text, checks against the OWASP Mobile Top 10, and reports in SARIF for CI.
